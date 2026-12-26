@@ -11,3 +11,12 @@ access_token.txt
 web_s.py
 gen_token.py
 .env
+# credentials - never commit
+.env
+access_token.txt
+
+# logs
+*.log
+
+# scratch data
+testing.csv
